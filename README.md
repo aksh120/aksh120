@@ -4,9 +4,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aksh120&label=Profile%20views&color=0e75b6&style=flat" alt="aksh120" /> </p>
 
-- 👨‍💻 All of my projects are available at [https://akimbolabs.site](https://akimbolabs.site)
+- 👨‍💻 All of my projects are available at [https://akibolabs.com](https://akibolabs.com)
 
-- 📫 How to reach me **akshat@akimbolabs.site** | **records.akshat@gmail.com**
+- 📫 How to reach me **records.akshat@gmail.com**
 
 ###
 
